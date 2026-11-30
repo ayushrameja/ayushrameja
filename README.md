@@ -9,8 +9,8 @@ I like work you can play with, ship and get feedback on.
 
 ### Now building
 
-| | |
-|---|---|
+| Project | What it is |
+|:--|:--|
 | 🎯 **[Greytrace](https://github.com/Low-HP-Studios/greytrace)** | A tactical shooter prototype that runs in the browser. React + Three.js. **[Play →](https://greytrace.lowhp.studio)** |
 | 🚀 **[Burnhop](https://github.com/ayushrameja/burnhop)** | A shooting range and arena with jet boots. Canvas 2D, React, Colyseus. **[Play →](https://burnhop.lowhp.studio)** |
 | 🧱 **[Templio](https://github.com/Low-HP-Studios/templio)** | A website builder for portfolios, studio sites and community hubs. Invite-only beta. **[templio.app →](https://templio.app)** |
