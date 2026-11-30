@@ -1,11 +1,15 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/header-light.svg">
-  <img alt="Ayush Rameja. Turning ideas into meaningful work. Engineer at Autodesk, building games and tools at Low HP Studio." src="assets/header-dark.svg" width="100%">
-</picture>
+<p align="center">
+  <img alt="Ayush Rameja. Full-stack engineer building useful digital products. Built with care. Driven by curiosity." src="assets/header.svg" width="100%">
+</p>
 
-I build products at **Autodesk** by day. At night (and on weekends) I make browser games and tools at **[Low HP Studio](https://lowhp.studio)**.
-I like work you can play with, ship and get feedback on.
+<p align="center">
+  Building products at <b>Autodesk</b> by day, browser games at <a href="https://lowhp.studio"><b>Low HP Studio</b></a> by night.<br>
+  I like work you can play with, ship and get feedback on.
+</p>
+
+<p align="center">
+  <a href="https://ayush.im">ayush.im</a> · <a href="https://x.com/RamejaAyush">X / @RamejaAyush</a> · <a href="https://lowhp.studio">Low HP Studio</a>
+</p>
 
 ### Now building
 
@@ -24,7 +28,3 @@ I like work you can play with, ship and get feedback on.
 </picture>
 
 <sub>Updated every 6 hours by a GitHub Action. HP drops 14 per idle day. It's the studio name, not a cry for help. Mostly.</sub>
-
-### Find me
-
-[ayush.im](https://ayush.im) · [X / @RamejaAyush](https://x.com/RamejaAyush) · [Low HP Studio](https://lowhp.studio)
