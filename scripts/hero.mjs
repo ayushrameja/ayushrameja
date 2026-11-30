@@ -1,4 +1,4 @@
-// Generates assets/header.svg: a README-sized take on the ayush.im hero.
+// Generates assets/hero.svg: a README-sized take on the ayush.im hero.
 // Centred layout: the monogram on a card framed by four quarter-disc tiles, name, tagline.
 // The hero is always dark on the site, so one file serves both GitHub themes.
 import { writeFileSync } from "node:fs";
@@ -105,5 +105,5 @@ ${tiles.map((t, i) => `<path d="${rr(t.x, t.y, T, T, t.r)}" fill="url(#tile-${i}
 </svg>
 `;
 
-writeFileSync(new URL("../assets/header.svg", import.meta.url), svg);
-console.log(`header.svg written (${(svg.length / 1024).toFixed(0)} KB)`);
+writeFileSync(new URL("../assets/hero.svg", import.meta.url), svg);
+console.log(`hero.svg written (${(svg.length / 1024).toFixed(0)} KB)`);

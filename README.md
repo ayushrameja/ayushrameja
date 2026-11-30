@@ -1,5 +1,5 @@
 <p align="center">
-  <img alt="Ayush Rameja. Full-stack engineer building useful digital products. Built with care. Driven by curiosity." src="assets/header.svg" width="100%">
+  <img alt="Ayush Rameja. Full-stack engineer building useful digital products. Built with care. Driven by curiosity." src="assets/hero.svg" width="100%">
 </p>
 
 <p align="center">
