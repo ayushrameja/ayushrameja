@@ -1,0 +1,37 @@
+name: Update HP bar
+
+on:
+  schedule:
+    - cron: "17 */6 * * *" # every 6 hours
+  workflow_dispatch:
+  push:
+    paths: ["scripts/hp.mjs", ".github/workflows/hp.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hp-bar
+  cancel-in-progress: true
+
+jobs:
+  hp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Render HP bar
+        run: node scripts/hp.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          HP_USER: ${{ github.repository_owner }}
+      - name: Commit if changed
+        run: |
+          git diff --quiet -- assets && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/hp-*.svg
+          git commit -m "chore: update HP bar"
+          git push
