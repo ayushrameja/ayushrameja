@@ -3,16 +3,11 @@
 <desc id="d">Full-stack engineer building useful digital products. Built with care. Driven by curiosity.</desc>
 <defs>
   <clipPath id="panel"><rect width="1280" height="600" rx="56"/></clipPath>
-  <radialGradient id="card-glow" cx=".5" cy=".5" r=".6"><stop offset="0" stop-color="#ffffff" stop-opacity=".07"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/></radialGradient>
   <radialGradient id="glow-a" cx="0" cy=".62" r=".5" gradientTransform="translate(0 .62) scale(.6 1.28) translate(0 -.62)"><stop offset="0" stop-color="#7c5cff" stop-opacity=".55"/><stop offset="1" stop-color="#7c5cff" stop-opacity="0"/></radialGradient>
   <radialGradient id="glow-b" cx=".3" cy="1" r=".5" gradientTransform="translate(.3 1) scale(1.08 .72) translate(-.3 -1)"><stop offset="0" stop-color="#ff5a3c" stop-opacity=".45"/><stop offset="1" stop-color="#ff5a3c" stop-opacity="0"/></radialGradient>
   <radialGradient id="glow-c" cx="1" cy=".38" r=".5" gradientTransform="translate(1 .38) scale(.6 1.28) translate(-1 -.38)"><stop offset="0" stop-color="#5cc8ff" stop-opacity=".45"/><stop offset="1" stop-color="#5cc8ff" stop-opacity="0"/></radialGradient>
   <radialGradient id="glow-d" cx=".7" cy="0" r=".5" gradientTransform="translate(.7 0) scale(1.08 .72) translate(-.7 0)"><stop offset="0" stop-color="#c8f53c" stop-opacity=".32"/><stop offset="1" stop-color="#c8f53c" stop-opacity="0"/></radialGradient>
   <linearGradient id="marquee" x1="0" x2="1280" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="#7c5cff"/><stop offset=".33" stop-color="#5cc8ff"/><stop offset=".66" stop-color="#c8f53c"/><stop offset="1" stop-color="#ff5a3c"/></linearGradient>
-  <linearGradient id="tile-0" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#9176ff"/><stop offset=".42" stop-color="#7c5cff"/><stop offset="1" stop-color="#b05bb1"/></linearGradient>
-  <linearGradient id="tile-1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d1f75b"/><stop offset=".42" stop-color="#c8f53c"/><stop offset="1" stop-color="#9de38a"/></linearGradient>
-  <linearGradient id="tile-2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#76d1ff"/><stop offset=".42" stop-color="#5cc8ff"/><stop offset="1" stop-color="#699dff"/></linearGradient>
-  <linearGradient id="tile-3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff745b"/><stop offset=".42" stop-color="#ff5a3c"/><stop offset="1" stop-color="#e9983c"/></linearGradient>
   <linearGradient id="mark-0" x2="1" y2="1"><stop offset="0" stop-color="#a38dff"/><stop offset=".45" stop-color="#7c5cff"/><stop offset="1" stop-color="#cb5b8a"/></linearGradient>
   <linearGradient id="mark-1" x2="1" y2="1"><stop offset="0" stop-color="#d9f877"/><stop offset=".45" stop-color="#c8f53c"/><stop offset="1" stop-color="#87dab1"/></linearGradient>
   <linearGradient id="mark-2" x2="1" y2="1"><stop offset="0" stop-color="#ff8c77"/><stop offset=".45" stop-color="#ff5a3c"/><stop offset="1" stop-color="#deb73c"/></linearGradient>
@@ -20,11 +15,6 @@
   <filter id="grain" x="0" y="0" width="100%" height="100%">
     <feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" stitchTiles="stitch"/>
     <feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .9 -.62"/>
-  </filter>
-  <filter id="tile-grain" x="0" y="0" width="100%" height="100%">
-    <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch" result="n"/>
-    <feColorMatrix in="n" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 1.4 -.7" result="w"/>
-    <feComposite in="w" in2="SourceGraphic" operator="in"/>
   </filter>
 </defs>
 <style>
@@ -51,18 +41,7 @@
   <text x="1224" y="62" text-anchor="end">Bengaluru, India</text>
 </g>
 
-<path d="M524,124H512A12,12 0 0 1 524,136V216A12,12 0 0 1 512,228H432A12,12 0 0 1 420,216V228A104,104 0 0 1 524,124Z" fill="url(#tile-0)"/>
-<path d="M524,124H512A12,12 0 0 1 524,136V216A12,12 0 0 1 512,228H432A12,12 0 0 1 420,216V228A104,104 0 0 1 524,124Z" fill="#fff" filter="url(#tile-grain)" opacity=".35"/>
-<path d="M432,236H512A12,12 0 0 1 524,248V328A12,12 0 0 1 512,340H524A104,104 0 0 1 420,236V248A12,12 0 0 1 432,236Z" fill="url(#tile-1)"/>
-<path d="M432,236H512A12,12 0 0 1 524,248V328A12,12 0 0 1 512,340H524A104,104 0 0 1 420,236V248A12,12 0 0 1 432,236Z" fill="#fff" filter="url(#tile-grain)" opacity=".35"/>
-<path d="M768,124H756A104,104 0 0 1 860,228V216A12,12 0 0 1 848,228H768A12,12 0 0 1 756,216V136A12,12 0 0 1 768,124Z" fill="url(#tile-2)"/>
-<path d="M768,124H756A104,104 0 0 1 860,228V216A12,12 0 0 1 848,228H768A12,12 0 0 1 756,216V136A12,12 0 0 1 768,124Z" fill="#fff" filter="url(#tile-grain)" opacity=".35"/>
-<path d="M768,236H848A12,12 0 0 1 860,248V236A104,104 0 0 1 756,340H768A12,12 0 0 1 756,328V248A12,12 0 0 1 768,236Z" fill="url(#tile-3)"/>
-<path d="M768,236H848A12,12 0 0 1 860,248V236A104,104 0 0 1 756,340H768A12,12 0 0 1 756,328V248A12,12 0 0 1 768,236Z" fill="#fff" filter="url(#tile-grain)" opacity=".35"/>
-<rect x="532" y="124" width="216" height="216" rx="28" fill="#131317"/>
-<rect x="532" y="124" width="216" height="216" rx="28" fill="url(#card-glow)"/>
-<rect x="532.5" y="124.5" width="215" height="215" rx="27.5" fill="none" stroke="#34343c"/>
-<g transform="translate(556 192) scale(1.6)">
+<g transform="translate(470.4 152) scale(3.2)">
   <path d="M24.466 1V24L1.0194 24C1.27024 17.9788 3.82103 12.2706 8.16493 8.00942C12.5088 3.74826 18.3279 1.24607 24.466 1ZM22.4272 10.25V20L10.9587 20C11.8172 17.5232 13.3317 15.3149 15.347 13.6016C17.3623 11.8882 19.8059 10.7315 22.4272 10.25Z" fill="url(#mark-0)" fill-rule="evenodd"/>
   <path d="M26.5049 1C32.643 1.24607 38.4621 3.74826 42.806 8.00942C47.1499 12.2706 49.7006 17.9788 49.9515 24H26.5049V1ZM30.5826 10.25V20H42.051C41.1925 17.5232 39.678 15.3149 37.6627 13.6016C35.6474 11.8882 33.2038 10.7315 30.5826 10.25Z" fill="url(#mark-1)" fill-rule="evenodd"/>
   <path d="M1.01941 26H24.466V49C18.3279 48.7539 12.5088 46.2517 8.16494 41.9906C3.82103 37.7294 1.27025 32.0212 1.01941 26ZM10.449 28H20.3883V39.25C17.8634 38.4079 15.6123 36.9222 13.8657 34.9453C12.1191 32.9684 10.9399 30.5713 10.449 28Z" fill="url(#mark-2)" fill-rule="evenodd"/>
