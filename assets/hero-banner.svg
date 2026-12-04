@@ -29,19 +29,14 @@
   <rect width="1280" height="600" fill="url(#glow-b)"/>
   <rect width="1280" height="600" fill="url(#glow-c)"/>
   <rect width="1280" height="600" fill="url(#glow-d)"/>
-  <g class="marquee" opacity=".17" font-family="'Inter Tight', Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="168" letter-spacing="-5" fill="url(#marquee)">
-    <text x="-90" y="290">Built from curiosity. Built from curiosity. Built from curiosity. Built from curiosity. </text>
+  <g class="marquee" opacity=".17" font-family="'Inter Tight', Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="180" letter-spacing="-6" fill="url(#marquee)">
+    <text x="-90" y="292.4">Built from curiosity. Built from curiosity. Built from curiosity. Built from curiosity. </text>
   </g>
   <rect width="1280" height="600" filter="url(#grain)" opacity=".45"/>
 </g>
 <rect x=".5" y=".5" width="1279" height="599" rx="56" fill="none" stroke="#34343c"/>
 
-<g font-family="'Inter Tight', Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="22" fill="#a9a6b3">
-  <text x="56" y="62">India · IST</text>
-  <text x="1224" y="62" text-anchor="end">Bengaluru, India</text>
-</g>
-
-<g transform="translate(470.4 152) scale(3.2)">
+<g transform="translate(438.6 88.2) scale(3.8)">
   <path d="M24.466 1V24L1.0194 24C1.27024 17.9788 3.82103 12.2706 8.16493 8.00942C12.5088 3.74826 18.3279 1.24607 24.466 1ZM22.4272 10.25V20L10.9587 20C11.8172 17.5232 13.3317 15.3149 15.347 13.6016C17.3623 11.8882 19.8059 10.7315 22.4272 10.25Z" fill="url(#mark-0)" fill-rule="evenodd"/>
   <path d="M26.5049 1C32.643 1.24607 38.4621 3.74826 42.806 8.00942C47.1499 12.2706 49.7006 17.9788 49.9515 24H26.5049V1ZM30.5826 10.25V20H42.051C41.1925 17.5232 39.678 15.3149 37.6627 13.6016C35.6474 11.8882 33.2038 10.7315 30.5826 10.25Z" fill="url(#mark-1)" fill-rule="evenodd"/>
   <path d="M1.01941 26H24.466V49C18.3279 48.7539 12.5088 46.2517 8.16494 41.9906C3.82103 37.7294 1.27025 32.0212 1.01941 26ZM10.449 28H20.3883V39.25C17.8634 38.4079 15.6123 36.9222 13.8657 34.9453C12.1191 32.9684 10.9399 30.5713 10.449 28Z" fill="url(#mark-2)" fill-rule="evenodd"/>
@@ -53,12 +48,8 @@
 </g>
 
 <g font-family="'Inter Tight', Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" text-anchor="middle">
-  <text x="640" y="422" font-size="56" font-weight="600" letter-spacing="-2" fill="#f4f1ea">Ayush Rameja</text>
-  <text x="640" y="464" font-size="22" fill="#f4f1ea">Full-stack engineer building useful digital products.</text>
-  <text x="640" y="494" font-size="22" fill="#a9a6b3">Built with care. Driven by curiosity.</text>
-</g>
-<g font-family="'Inter Tight', Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" fill="#a9a6b3">
-  <text x="56" y="560">Thoughtful interfaces. Working software.</text>
-  <text x="1224" y="560" text-anchor="end">Autodesk · Low HP Studio</text>
+  <text x="640" y="400.4" font-size="84" font-weight="600" letter-spacing="-3" fill="#f4f1ea">Ayush Rameja</text>
+  <text x="640" y="460.4" font-size="30" fill="#f4f1ea">Full-stack engineer building useful digital products.</text>
+  <text x="640" y="502.4" font-size="30" fill="#a9a6b3">Built with care. Driven by curiosity.</text>
 </g>
 </svg>

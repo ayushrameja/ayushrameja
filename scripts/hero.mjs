@@ -1,4 +1,4 @@
-// Generates assets/banner.svg: a README-sized take on the ayush.im hero.
+// Generates assets/hero-banner.svg: a README-sized take on the ayush.im hero.
 // Centred layout: the monogram on its own over the hero glow, name, tagline.
 // The hero is always dark on the site, so one file serves both GitHub themes.
 import { writeFileSync } from "node:fs";
@@ -20,9 +20,10 @@ const heroTiles = ["M24.466 1V24L1.0194 24C1.27024 17.9788 3.82103 12.2706 8.164
 const markTones = [["violet", "coral"], ["lime", "sky"], ["coral", "lime"], ["sky", "violet"]];
 
 // The logo sits in a 216px-tall band where the site's mosaic sits.
-const P = 216, PY = 124, MY = PY;
+// Vertical rhythm: logo, then name, tagline and supporting line, centred as one block.
+const LY = 92;
 
-const S = 3.2; // monogram scale (viewBox is 105 x 50)
+const S = 3.8; // monogram scale (viewBox is 105 x 50): about 400 x 190
 const marquee = "Built from curiosity. Built from curiosity. ";
 
 const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-labelledby="t d">
@@ -53,33 +54,24 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" 
   <rect width="${W}" height="${H}" fill="url(#glow-b)"/>
   <rect width="${W}" height="${H}" fill="url(#glow-c)"/>
   <rect width="${W}" height="${H}" fill="url(#glow-d)"/>
-  <g class="marquee" opacity=".17" font-family="${FONT}" font-size="168" letter-spacing="-5" fill="url(#marquee)">
-    <text x="-90" y="${MY + P / 2 + 58}">${marquee}${marquee}</text>
+  <g class="marquee" opacity=".17" font-family="${FONT}" font-size="180" letter-spacing="-6" fill="url(#marquee)">
+    <text x="-90" y="${LY + 48 * S + 18}">${marquee}${marquee}</text>
   </g>
   <rect width="${W}" height="${H}" filter="url(#grain)" opacity=".45"/>
 </g>
 <rect x=".5" y=".5" width="${W - 1}" height="${H - 1}" rx="${R}" fill="none" stroke="${LINE}"/>
 
-<g font-family="${FONT}" font-size="22" fill="${MUTED}">
-  <text x="56" y="62">India · IST</text>
-  <text x="${W - 56}" y="62" text-anchor="end">Bengaluru, India</text>
-</g>
-
-<g transform="translate(${CX - 52.5 * S - 0.5 * S} ${PY + (P - 48 * S) / 2 - 1 * S}) scale(${S})">
+<g transform="translate(${CX - 52.5 * S - 0.5 * S} ${LY - 1 * S}) scale(${S})">
   ${heroTiles.map((d, i) => `<path d="${d}" fill="url(#mark-${i % 4})" fill-rule="evenodd"/>`).join("\n  ")}
 </g>
 
 <g font-family="${FONT}" text-anchor="middle">
-  <text x="${CX}" y="${MY + P + 82}" font-size="56" font-weight="600" letter-spacing="-2" fill="${INK}">Ayush Rameja</text>
-  <text x="${CX}" y="${MY + P + 124}" font-size="22" fill="${INK}">Full-stack engineer building useful digital products.</text>
-  <text x="${CX}" y="${MY + P + 154}" font-size="22" fill="${MUTED}">Built with care. Driven by curiosity.</text>
-</g>
-<g font-family="${FONT}" font-size="20" fill="${MUTED}">
-  <text x="56" y="${H - 40}">Thoughtful interfaces. Working software.</text>
-  <text x="${W - 56}" y="${H - 40}" text-anchor="end">Autodesk · Low HP Studio</text>
+  <text x="${CX}" y="${LY + 48 * S + 126}" font-size="84" font-weight="600" letter-spacing="-3" fill="${INK}">Ayush Rameja</text>
+  <text x="${CX}" y="${LY + 48 * S + 186}" font-size="30" fill="${INK}">Full-stack engineer building useful digital products.</text>
+  <text x="${CX}" y="${LY + 48 * S + 228}" font-size="30" fill="${MUTED}">Built with care. Driven by curiosity.</text>
 </g>
 </svg>
 `;
 
-writeFileSync(new URL("../assets/banner.svg", import.meta.url), svg);
-console.log(`banner.svg written (${(svg.length / 1024).toFixed(0)} KB)`);
+writeFileSync(new URL("../assets/hero-banner.svg", import.meta.url), svg);
+console.log(`hero-banner.svg written (${(svg.length / 1024).toFixed(0)} KB)`);
