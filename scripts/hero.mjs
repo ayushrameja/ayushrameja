@@ -1,4 +1,4 @@
-// Generates assets/hero-banner.svg: a README-sized take on the ayush.im hero.
+// Generates assets/profile-banner.svg: a README-sized take on the ayush.im hero.
 // Centred layout: the monogram on its own over the hero glow, name, tagline.
 // The hero is always dark on the site, so one file serves both GitHub themes.
 import { writeFileSync } from "node:fs";
@@ -22,6 +22,8 @@ const markTones = [["violet", "coral"], ["lime", "sky"], ["coral", "lime"], ["sk
 // The logo sits in a 216px-tall band where the site's mosaic sits.
 // Vertical rhythm: logo, then name, tagline and supporting line, centred as one block.
 const LY = 92;
+// Background line: 10% under the old 180px, its cap-height centred on the logo's middle.
+const MQ = 162;
 
 const S = 3.8; // monogram scale (viewBox is 105 x 50): about 400 x 190
 const marquee = "Built from curiosity. Built from curiosity. ";
@@ -54,8 +56,8 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" 
   <rect width="${W}" height="${H}" fill="url(#glow-b)"/>
   <rect width="${W}" height="${H}" fill="url(#glow-c)"/>
   <rect width="${W}" height="${H}" fill="url(#glow-d)"/>
-  <g class="marquee" opacity=".17" font-family="${FONT}" font-size="180" letter-spacing="-6" fill="url(#marquee)">
-    <text x="-90" y="${LY + 48 * S + 18}">${marquee}${marquee}</text>
+  <g class="marquee" opacity=".17" font-family="${FONT}" font-size="${MQ}" letter-spacing="-5" fill="url(#marquee)">
+    <text x="-90" y="${LY + 24 * S + 0.33 * MQ}">${marquee}${marquee}</text>
   </g>
   <rect width="${W}" height="${H}" filter="url(#grain)" opacity=".45"/>
 </g>
@@ -73,5 +75,5 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="${W}" height="${H}" 
 </svg>
 `;
 
-writeFileSync(new URL("../assets/hero-banner.svg", import.meta.url), svg);
-console.log(`hero-banner.svg written (${(svg.length / 1024).toFixed(0)} KB)`);
+writeFileSync(new URL("../assets/profile-banner.svg", import.meta.url), svg);
+console.log(`profile-banner.svg written (${(svg.length / 1024).toFixed(0)} KB)`);

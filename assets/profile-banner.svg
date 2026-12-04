@@ -29,8 +29,8 @@
   <rect width="1280" height="600" fill="url(#glow-b)"/>
   <rect width="1280" height="600" fill="url(#glow-c)"/>
   <rect width="1280" height="600" fill="url(#glow-d)"/>
-  <g class="marquee" opacity=".17" font-family="'Inter Tight', Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="180" letter-spacing="-6" fill="url(#marquee)">
-    <text x="-90" y="292.4">Built from curiosity. Built from curiosity. Built from curiosity. Built from curiosity. </text>
+  <g class="marquee" opacity=".17" font-family="'Inter Tight', Inter, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="162" letter-spacing="-5" fill="url(#marquee)">
+    <text x="-90" y="236.66">Built from curiosity. Built from curiosity. Built from curiosity. Built from curiosity. </text>
   </g>
   <rect width="1280" height="600" filter="url(#grain)" opacity=".45"/>
 </g>
