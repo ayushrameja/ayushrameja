@@ -8,7 +8,7 @@
 </p>
 
 <p align="center">
-  <a href="https://ayush.im">ayush.im</a> · <a href="https://x.com/RamejaAyush">X / @RamejaAyush</a> · <a href="https://lowhp.studio">Low HP Studio</a>
+  <a href="https://ayush.im">ayush.im</a> · <a href="https://x.com/ayushrameja">X / @ayushrameja</a> · <a href="https://lowhp.studio">Low HP Studio</a>
 </p>
 
 ### Now building
