@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="168" viewBox="0 0 1280 168" role="img" aria-labelledby="t">
-<title id="t">HP 100/100 (FULL HP). Last contribution today. 62 contributions in the last 7 days.</title>
+<title id="t">HP 100/100 (FULL HP). Last contribution today. 84 contributions in the last 7 days.</title>
 <style>
   .seg { transform-box: fill-box; transform-origin: left; animation: fill .5s cubic-bezier(.22,1,.36,1) both; }
   @keyframes fill { from { transform: scaleX(0); } }
@@ -32,7 +32,7 @@
   <rect class="seg" style="animation-delay:0.68s" x="842.1" y="76" width="39.3" height="26" rx="5" fill="#c8f53c"/>
   <rect class="seg" style="animation-delay:0.72s" x="887.4" y="76" width="39.3" height="26" rx="5" fill="#c8f53c"/>
   <rect class="seg" style="animation-delay:0.76s" x="932.7" y="76" width="39.3" height="26" rx="5" fill="#c8f53c"/>
-  <text x="72" y="136" font-size="17" fill="#a9a6b3">Shipping. Do not disturb.  ·  last commit today  ·  62 this week  ·  streak 2d</text>
+  <text x="72" y="136" font-size="17" fill="#a9a6b3">Shipping. Do not disturb.  ·  last commit today  ·  84 this week  ·  streak 3d</text>
   <text x="1208" y="94" font-size="15" fill="#a9a6b3" text-anchor="end" opacity=".8">−14/day idle</text>
   <text x="1208" y="116" font-size="15" fill="#a9a6b3" text-anchor="end" opacity=".8">commit to heal</text>
 </g>
